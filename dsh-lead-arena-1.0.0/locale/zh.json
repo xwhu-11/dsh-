@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Lead 竞争轮竞技场",
-    "description": "把「Lead 总控 + 双盲团队竞争」的轮次循环、统一判分、奖惩积分与交接义务固化为可复用工具：arena_init / arena_round_open / arena_record / arena_judge / arena_status / arena_finalize。"
-  }
-}

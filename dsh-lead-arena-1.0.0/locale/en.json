@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Lead-Competition Arena",
-    "description": "Codifies the Lead-orchestrated double-blind team competition into reusable tools: round loop, unified judging, reward/punishment scoring, and hand-off obligations (arena_init / arena_round_open / arena_record / arena_judge / arena_status / arena_finalize)."
-  }
-}

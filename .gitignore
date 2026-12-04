@@ -1,0 +1,7 @@
+﻿node_modules/
+.arena/
+dist/
+*.log
+*.zip
+__pycache__/
+.DS_Store

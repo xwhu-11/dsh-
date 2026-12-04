@@ -1,0 +1,5 @@
+- insert:
+    - id: lead-arena
+      name: '@local/dsh-lead-arena'
+      config:
+        promptSection: true
